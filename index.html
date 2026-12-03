@@ -29,23 +29,41 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavi
 #gaps{font-size:2.6vmin;margin-top:.6vmin;line-height:1.3}
 #mini{position:absolute;right:2vmin;top:2vmin;width:25vmin;height:25vmin;background:rgba(24,18,36,.58);border:.4vmin solid rgba(255,255,255,.28);border-radius:2.2vmin;pointer-events:none}
 #btnRestart{position:absolute;right:29vmin;top:2vmin;width:9vmin;height:9vmin;border-radius:50%;border:.5vmin solid rgba(255,255,255,.5);background:rgba(24,18,36,.58);color:#fff;font-size:5.5vmin;line-height:1;padding:0}
+#tyrePanel{right:2vmin;top:29vmin;width:25vmin;padding:1vmin 1.4vmin}
+.trow{display:flex;align-items:center;gap:1.4vmin}
+#tCirc{width:8vmin;height:8vmin;border-radius:50%;border:.6vmin solid #fff;display:flex;align-items:center;justify-content:center;font-size:4.6vmin;color:#222;text-shadow:none;font-style:normal}
+.tbars{flex:1}
+.bl{font-size:1.9vmin;line-height:2.2vmin}
+.bar{height:1.6vmin;background:rgba(0,0,0,.45);border-radius:1vmin;overflow:hidden;margin-bottom:.4vmin}
+#tBar,#fBar{height:100%;width:100%;transition:width .2s}
+#tsel{position:absolute;right:2vmin;top:43vmin;display:flex;align-items:center;gap:1.2vmin}
+#tselLbl{font-size:2vmin;font-weight:900;font-style:italic;color:#fff;text-shadow:0 .3vmin 0 rgba(0,0,0,.5);margin-right:.6vmin}
+.tb{width:7.4vmin;height:7.4vmin;border-radius:50%;border:.5vmin solid #fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:3.6vmin;touch-action:none}
+.tb[data-t=S]{background:#ff3b3b;color:#fff}
+.tb[data-t=M]{background:#ffd23f;color:#222}
+.tb[data-t=H]{background:#fafafa;color:#222}
+.tb.sel{outline:.7vmin solid #5dff8f}
 #lights{position:absolute;left:50%;top:24vmin;transform:translateX(-50%);display:none;gap:2vmin;padding:1.6vmin 2.4vmin;background:rgba(24,18,36,.7);border-radius:3vmin;border:.4vmin solid rgba(255,255,255,.3);pointer-events:none}
 .lamp{width:6.5vmin;height:6.5vmin;border-radius:50%;background:#2a2a33;border:.4vmin solid #555}
 .lamp.on{background:#ff2a2a;border-color:#ffb3b3;box-shadow:0 0 3vmin #ff2a2a}
 #msg{position:absolute;left:0;right:0;top:20%;text-align:center;font-size:18vmin;font-weight:900;font-style:italic;color:#fff;text-shadow:0 1vmin 0 rgba(0,0,0,.4);pointer-events:none;display:none}
 #msg.go{color:#5dff8f}
 #msg.lap{font-size:7vmin;color:#ffd1dc;top:22%}
-#warn{position:absolute;left:0;right:0;top:40%;text-align:center;font-size:5vmin;font-weight:900;font-style:italic;color:#ff5a5a;text-shadow:0 .5vmin 0 rgba(0,0,0,.5);pointer-events:none;display:none}
+#pitStat{position:absolute;left:0;right:0;top:36vmin;text-align:center;font-size:4.4vmin;font-weight:900;font-style:italic;color:#ffd23f;text-shadow:0 .5vmin 0 rgba(0,0,0,.5);pointer-events:none}
+#warn{position:absolute;left:0;right:0;top:46vmin;text-align:center;font-size:5vmin;font-weight:900;font-style:italic;color:#ff5a5a;text-shadow:0 .5vmin 0 rgba(0,0,0,.5);pointer-events:none;display:none}
 #speedBox{bottom:3vmin;left:50%;transform:translateX(-50%);text-align:center;line-height:1}
 #spd{font-size:10vmin}
 #unit{font-size:2.6vmin;color:#ffd1dc}
 #gear{display:inline-block;margin-top:1vmin;min-width:6vmin;padding:.6vmin 1.4vmin;font-size:3.6vmin;border-radius:1.6vmin;background:rgba(24,18,36,.58);border:.4vmin solid rgba(255,255,255,.28)}
 .btn{position:absolute;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;border-radius:3vmin;border:.6vmin solid rgba(255,255,255,.55);background:rgba(255,255,255,.18);touch-action:none;transition:transform .05s,filter .05s}
 .btn.on{transform:scale(.93);filter:brightness(1.6)}
+.btn.act{background:rgba(255,210,63,.55);border-color:#ffd23f}
 #ctrlLeft{left:3vmin;bottom:4vmin;width:22vmin;height:22vmin;font-size:9vmin}
 #ctrlRight{left:28vmin;bottom:4vmin;width:22vmin;height:22vmin;font-size:9vmin}
 #ctrlBrake{right:30vmin;bottom:4vmin;width:22vmin;height:22vmin;font-size:3.4vmin;background:rgba(255,77,77,.38);border-color:#ff8a8a}
 #ctrlGas{right:3vmin;bottom:4vmin;width:23vmin;height:31vmin;font-size:4vmin;background:rgba(68,209,122,.38);border-color:#8affb5}
+#btnEng{left:calc(50% - 31vmin);bottom:3vmin;width:17vmin;height:10vmin;font-size:2.4vmin;text-align:center;line-height:1.2;border-radius:2vmin}
+#btnPit{left:calc(50% + 13vmin);bottom:3vmin;width:17vmin;height:10vmin;font-size:3.4vmin;border-radius:2vmin}
 #startScreen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vmin;background:linear-gradient(160deg,#ffb3c7 0%,#a8dcff 100%);color:#fff;text-align:center;z-index:10}
 #startScreen h1{margin:0;font-size:14vmin;font-style:italic;font-weight:900;letter-spacing:.5vmin;text-shadow:0 1vmin 0 #e8344e,0 1.6vmin 0 rgba(0,0,0,.25)}
 #startScreen p{margin:0;font-size:3vmin;color:#2b2d42;font-weight:700}
@@ -70,7 +88,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavi
 <body>
 <div id="stage">
   <div id="timing" class="hud panel">
-    <div id="lapNo">LAP 1/3</div>
+    <div id="lapNo">LAP 1/5</div>
     <div id="curTime">0:00.000</div>
     <div class="small"><b>LAST</b><span id="lastTime">--:--.---</span></div>
     <div class="small"><b>BEST</b><span id="bestTime">--:--.---</span></div>
@@ -79,8 +97,22 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavi
   <div id="posBox" class="hud"><div id="pos">P8<small>/10</small></div><div id="gaps"></div></div>
   <canvas id="mini" width="220" height="220"></canvas>
   <button id="btnRestart">↺</button>
+  <div id="tyrePanel" class="hud panel">
+    <div class="trow">
+      <div id="tCirc">M</div>
+      <div class="tbars">
+        <div class="bl">TYRE</div><div class="bar"><div id="tBar"></div></div>
+        <div class="bl">FUEL</div><div class="bar"><div id="fBar"></div></div>
+      </div>
+    </div>
+  </div>
+  <div id="tsel">
+    <span id="tselLbl">START</span>
+    <div class="tb" data-t="S">S</div><div class="tb" data-t="M">M</div><div class="tb" data-t="H">H</div>
+  </div>
   <div id="lights"><div class="lamp"></div><div class="lamp"></div><div class="lamp"></div><div class="lamp"></div><div class="lamp"></div></div>
   <div id="msg"></div>
+  <div id="pitStat"></div>
   <div id="warn">OFF TRACK</div>
   <div id="speedBox" class="hud">
     <div id="spd">0</div><div id="unit">km/h</div><div id="gear">N</div>
@@ -89,10 +121,12 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavi
   <div id="ctrlRight" class="btn">▶</div>
   <div id="ctrlBrake" class="btn">BRAKE</div>
   <div id="ctrlGas" class="btn">GAS</div>
+  <div id="btnEng" class="btn">ENG<br>NORMAL</div>
+  <div id="btnPit" class="btn">PIT</div>
   <div id="results"></div>
   <div id="startScreen">
     <h1>APEX/RACING</h1>
-    <p>Tahap 2 · Balapan Penuh</p>
+    <p>Tahap 3 · Ban, Bahan Bakar &amp; Pit Stop</p>
     <button id="btnStart">TAP TO START</button>
     <p>Layar otomatis fullscreen &amp; landscape</p>
   </div>
@@ -108,9 +142,24 @@ const VMAX = 95;         // kecepatan maksimum teoritis (m/s)
 const ACC = 17;          // akselerasi dasar
 const BRK = 30;          // kekuatan rem
 const MAXYAW = 1.6;      // laju belok maksimum (rad/s)
-const TOTAL_LAPS = 3;    // jumlah lap balapan
+const TOTAL_LAPS = 5;    // jumlah lap balapan
 const BOT_MARGIN = 0.94; // seberapa dekat bot ke batas grip (makin kecil = bot makin pelan)
 const PLAYER_SLOT = 7;   // posisi start pemain (0 = pole, 7 = P8)
+const PIT_LIMIT = 28;    // batas kecepatan di pit lane (m/s, 28 = ±100 km/h)
+
+// Ban: base = grip dasar, wear = keausan per lap (dikali beban belok/rem)
+const COMP = {
+  S: { name: 'SOFT',   color: '#ff3b3b', base: 1.00, wear: 0.23 },
+  M: { name: 'MEDIUM', color: '#ffd23f', base: 0.98, wear: 0.145 },
+  H: { name: 'HARD',   color: '#fafafa', base: 0.96, wear: 0.09 }
+};
+// Mode mesin: tenaga, top speed, konsumsi bahan bakar
+const MODES = {
+  N: { name: 'NORMAL', pow: 1.00, vmax: 1.00, fuel: 1.00 },
+  P: { name: 'PUSH',   pow: 1.05, vmax: 1.03, fuel: 1.22 },
+  S: { name: 'SAVE',   pow: 0.94, vmax: 0.96, fuel: 0.80 }
+};
+const STOP_TIME = { top: 2.3, high: 2.5, mid: 2.7, low: 3.0 };
 
 const $ = id => document.getElementById(id);
 const stage = $('stage');
@@ -168,7 +217,8 @@ const curve = new THREE.CatmullRomCurve3(CTRL.map(p => new THREE.Vector3(p[0], 0
 const N = 900;
 const pts = curve.getSpacedPoints(N);
 pts.pop();
-const SPACING = curve.getLength() / N;
+const LAP_LEN = curve.getLength();
+const SPACING = LAP_LEN / N;
 const tan = [], nrm = [];
 for (let i = 0; i < N; i++) {
   const a = pts[(i + N - 1) % N], b = pts[(i + 1) % N];
@@ -179,9 +229,27 @@ for (let i = 0; i < N; i++) {
 let minX = 1e9, maxX = -1e9, minZ = 1e9, maxZ = -1e9;
 for (const p of pts) { minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x); minZ = Math.min(minZ, p.z); maxZ = Math.max(maxZ, p.z); }
 
-// Garis start/finish di tengah lintasan lurus utama
+// Garis start/finish di lintasan lurus utama
 let S0 = 0;
-{ let bd = 1e12; for (let i = 0; i < N; i++) { const d = pts[i].x * pts[i].x + (pts[i].z - 60) * (pts[i].z - 60); if (d < bd) { bd = d; S0 = i; } } }
+{ let bd = 1e12; for (let i = 0; i < N; i++) { const d = pts[i].x * pts[i].x + (pts[i].z - 100) * (pts[i].z - 100); if (d < bd) { bd = d; S0 = i; } } }
+function relMetersIdx(i) { let d = i - S0; if (d > N / 2) d -= N; else if (d < -N / 2) d += N; return d * SPACING; }
+
+// ===== Bahan bakar =====
+const FUEL_LAP = 0.925 / TOTAL_LAPS;                 // konsumsi per lap (mode normal), tangki penuh = 1.0
+const FUEL_PER_M = FUEL_LAP / (LAP_LEN * 0.82);
+
+// ===== Pit lane (jarak dalam meter relatif terhadap garis start; negatif = sebelum garis) =====
+const PIT_ENTRY = -270, RAMP_IN0 = -220, RAMP_IN1 = -140, LIMIT_START = -130;
+const LIMIT_END = 70, RAMP_OUT0 = 50, RAMP_OUT1 = 120;
+const PIT_FAST = 17, PIT_WORK = 21.5, PIT_MID = (PIT_FAST + PIT_WORK) / 2;
+const smooth = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };
+const pitShape = rel => smooth((rel - RAMP_IN0) / (RAMP_IN1 - RAMP_IN0)) - smooth((rel - RAMP_OUT0) / (RAMP_OUT1 - RAMP_OUT0));
+function pitLat(rel, c) {
+  let lat = -PIT_FAST * pitShape(rel);
+  const bump = smooth((rel - (c.boxM - 35)) / 20) - smooth((rel - (c.boxM + 6)) / 20);
+  lat -= (PIT_WORK - PIT_FAST) * Math.max(0, bump);
+  return lat;
+}
 
 function pushTri(P, Q, R, c, pos, col) {
   const ux = Q[0] - P[0], uz = Q[2] - P[2], vx = R[0] - P[0], vz = R[2] - P[2];
@@ -189,13 +257,15 @@ function pushTri(P, Q, R, c, pos, col) {
   for (const V of [P, Q, R]) { pos.push(V[0], V[1], V[2]); col.push(c.r, c.g, c.b); }
 }
 const ribMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0 });
+// o1, o2 boleh angka atau fungsi(i)
 function ribbon(o1, o2, y, colorFn, from = 0, count = N) {
+  const f = (o, i) => (typeof o === 'function' ? o(i) : o);
   const pos = [], col = [], c = new THREE.Color();
   for (let k = 0; k < count; k++) {
     const i = (from + k) % N, j = (i + 1) % N;
     const A = pts[i], B = pts[j], nA = nrm[i], nB = nrm[j];
-    const a1 = [A.x + nA.x * o1, y, A.z + nA.z * o1], a2 = [A.x + nA.x * o2, y, A.z + nA.z * o2];
-    const b1 = [B.x + nB.x * o1, y, B.z + nB.z * o1], b2 = [B.x + nB.x * o2, y, B.z + nB.z * o2];
+    const a1 = [A.x + nA.x * f(o1, i), y, A.z + nA.z * f(o1, i)], a2 = [A.x + nA.x * f(o2, i), y, A.z + nA.z * f(o2, i)];
+    const b1 = [B.x + nB.x * f(o1, j), y, B.z + nB.z * f(o1, j)], b2 = [B.x + nB.x * f(o2, j), y, B.z + nB.z * f(o2, j)];
     c.set(colorFn(i));
     pushTri(a1, a2, b1, c, pos, col);
     pushTri(a2, b2, b1, c, pos, col);
@@ -226,6 +296,15 @@ ribbon(HW - 0.7, HW - 0.3, 0.03, () => 0xffffff);
 ribbon(-HW + 0.3, -HW + 0.7, 0.03, () => 0xffffff);
 ribbon(-HW, HW, 0.04, () => 0xffffff, S0, 2);
 
+// Jalan pit lane (melebar dari trek, sisi negatif)
+{
+  const i0 = (S0 + Math.floor((RAMP_IN0 - 6) / SPACING) + N) % N;
+  const cnt = Math.ceil(((RAMP_OUT1 + 6) - (RAMP_IN0 - 6)) / SPACING);
+  const cen = i => -PIT_MID * pitShape(relMetersIdx(i));
+  const hw = i => 4.8 * Math.min(1, pitShape(relMetersIdx(i)) * 3);
+  ribbon(i => cen(i) - hw(i), i => cen(i) + hw(i), 0.07, () => 0x3a3d47, i0, cnt);
+}
+
 // Gerbang start
 {
   const g = new THREE.Group();
@@ -249,7 +328,7 @@ ribbon(-HW, HW, 0.04, () => 0xffffff, S0, 2);
   const cols = [0x5c6bc0, 0x7986cb, 0x9fa8da];
   for (let k = 0; k < 3; k++) {
     const m = new THREE.Mesh(new THREE.BoxGeometry(10 - k * 2.5, 3 + k * 3, 90), mat(cols[k]));
-    m.position.set(-(HW + 26) - k * 3, (3 + k * 3) / 2, 60);
+    m.position.set(-(HW + 26) - k * 3, (3 + k * 3) / 2, 100);
     scene.add(m);
   }
 }
@@ -267,7 +346,9 @@ function distToTrack(x, z) {
     tries++;
     const x = minX - 120 + rng() * (maxX - minX + 240);
     const z = minZ - 120 + rng() * (maxZ - minZ + 240);
-    if (distToTrack(x, z) > 24 && !(x < -20 && x > -60 && z > 10 && z < 110)) tp.push([x, z, 0.8 + rng() * 0.9]);
+    const inTribun = x < -20 && x > -60 && z > 40 && z < 160;
+    const inPit = x > 8 && x < 50 && z > -230 && z < 300;
+    if (distToTrack(x, z) > 24 && !inTribun && !inPit) tp.push([x, z, 0.8 + rng() * 0.9]);
   }
   const trunkGeo = new THREE.BoxGeometry(0.9, 2.4, 0.9); trunkGeo.translate(0, 1.2, 0);
   const crownGeo = new THREE.ConeGeometry(2.8, 6, 5); crownGeo.translate(0, 5.4, 0);
@@ -363,7 +444,10 @@ function makeRacer(o, isPlayer) {
     idx: 0, total: 0, prevTotal: 0, prog: 0, dist: 0, lat: 0, off: false, rank: 0,
     lapsDone: 0, lapStartT: 0, lastLap: null, bestLap: null,
     finished: false, finPos: 0, finT: 0, ai: !isPlayer,
-    errorT: 0, errSide: 1, baseOff: 0, offCur: 0, reactT: 0, paceNoise: 1
+    errorT: 0, errSide: 1, baseOff: 0, offCur: 0, reactT: 0, paceNoise: 1,
+    // ban, bahan bakar, pit
+    tyre: 'M', nextTyre: 'M', life: 1, fuel: 1, mode: 'N', tyreF: 1, gripEff: TIERS[o.tier],
+    pit: 'none', pitWant: false, stops: 0, boxM: 0, stopLeft: 0, pitThr: 0.3
   });
 }
 const player = makeRacer({ code: 'YOU', name: 'Kamu', team: 'Apex Racing', color: 0xe8344e, helmet: 0xffd23f, tier: 'mid', skill: 1 }, true);
@@ -372,6 +456,17 @@ const racers = [player, ...bots];
 const order = racers.slice();
 const gridOrder = [];
 { let bi = 0; for (let s = 0; s < racers.length; s++) gridOrder.push(s === PLAYER_SLOT ? player : bots[bi++]); }
+
+// Garasi tim di sisi pit lane
+gridOrder.forEach((c, k) => {
+  const idx = (S0 + Math.round((-90 + k * 14) / SPACING) + N) % N;
+  const t = tan[idx], n = nrm[idx], p = pts[idx];
+  const ry = Math.atan2(t.x, t.z);
+  const b = new THREE.Mesh(new THREE.BoxGeometry(6, 5, 11), mat(0xf2f2f6));
+  b.position.set(p.x - n.x * 28.5, 2.5, p.z - n.z * 28.5); b.rotation.y = ry; scene.add(b);
+  const s = new THREE.Mesh(new THREE.BoxGeometry(0.4, 3.2, 8), mat(c.color));
+  s.position.set(p.x - n.x * 25.3, 1.8, p.z - n.z * 25.3); s.rotation.y = ry; scene.add(s);
+});
 
 // ===== Posisi di trek =====
 function updateTrackPos(c) {
@@ -401,6 +496,14 @@ function rankCars() {
   });
   order.forEach((c, i) => { c.rank = i; });
 }
+const relMeters = c => relMetersIdx(c.idx);
+
+// ===== Ban dan bahan bakar =====
+const tyreCurve = L => (L > 0.35 ? 1 - 0.06 * (1 - L) / 0.65 : 0.94 - 0.24 * (0.35 - L) / 0.35);
+function updateEff(c) {
+  c.tyreF = COMP[c.tyre].base * tyreCurve(c.life);
+  c.gripEff = c.grip * c.tyreF * (1 - 0.025 * c.fuel);
+}
 
 // ===== Grid start =====
 let finishCount = 0;
@@ -418,7 +521,15 @@ function placeGrid() {
     c.lapsDone = 0; c.lapStartT = 0; c.lastLap = null; c.bestLap = null;
     c.finished = false; c.finPos = 0; c.finT = 0; c.ai = !c.isPlayer;
     c.errorT = 0; c.paceNoise = 1; c.offCur = lat; c.baseOff = (Math.random() - 0.5) * 3;
-    c.reactT = 0.12 + Math.random() * 0.35;
+    c.reactT = c.isPlayer ? 0 : 0.12 + Math.random() * 0.35;
+    c.life = 1; c.fuel = 1; c.mode = 'N'; c.pit = 'none'; c.pitWant = false; c.stops = 0;
+    c.boxM = -90 + s * 14; c.pitThr = 0.26 + Math.random() * 0.12;
+    if (!c.isPlayer) {
+      const r = Math.random();
+      c.tyre = r < 0.3 ? 'S' : (r < 0.75 ? 'M' : 'H');
+      c.nextTyre = 'M';
+    }
+    updateEff(c);
     updateTrackPos(c);
   });
   rankCars();
@@ -434,9 +545,10 @@ for (let i = 0; i < N; i++) {
 }
 const sfun = v => Math.min(v / 6, 1) / (1 + (v / 42) * (v / 42));
 const profCache = {};
-function getProfile(g) {
-  const key = g.toFixed(3);
+function getProfile(gRaw) {
+  const key = Math.round(gRaw / 0.02);
   if (profCache[key]) return profCache[key];
+  const g = key * 0.02;
   const vp = new Float32Array(N);
   for (let i = 0; i < N; i++) {
     const k = kappa[i]; let vc = 90;
@@ -457,30 +569,65 @@ function getProfile(g) {
 const wrapA = a => { while (a > Math.PI) a -= 2 * Math.PI; while (a < -Math.PI) a += 2 * Math.PI; return a; };
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
 
-// ===== AI bot =====
+// ===== Strategi bot (kapan pit, ban apa, mode mesin) =====
+function botStrategy(c) {
+  if (c.isPlayer || c.finished) return;
+  const frac = clamp((c.total - c.lapsDone * N) / N, 0, 1);
+  const remaining = TOTAL_LAPS - c.lapsDone - frac;
+  if (!c.pitWant && c.pit === 'none' && c.lapsDone < TOTAL_LAPS - 1 && c.life < c.pitThr && remaining > 1.3) {
+    c.pitWant = true;
+    c.nextTyre = remaining <= 2.2 ? 'S' : (remaining <= 3.4 ? 'M' : 'H');
+  }
+  c.mode = c.fuel < remaining * FUEL_LAP * 1.04 ? 'S' : 'N';
+}
+
+// ===== Alur pit stop =====
+function updatePit(c, dt) {
+  const rel = relMeters(c);
+  if (c.pit === 'none') {
+    if (c.pitWant && !c.finished && c.lapsDone < TOTAL_LAPS - 1 && rel >= PIT_ENTRY && rel < PIT_ENTRY + 40) c.pit = 'in';
+  } else if (c.pit === 'in') {
+    if (c.v < 0.8 && c.boxM - rel < 6) { c.pit = 'stop'; c.stopLeft = STOP_TIME[c.tier] + (Math.random() - 0.5) * 0.6; }
+  } else if (c.pit === 'stop') {
+    c.stopLeft -= dt;
+    if (c.stopLeft <= 0) { c.tyre = c.nextTyre; c.life = 1; c.pit = 'out'; c.pitWant = false; c.stops++; }
+  } else if (c.pit === 'out') {
+    if (rel > RAMP_OUT1) c.pit = 'none';
+  }
+}
+
+// ===== AI bot (juga dipakai mobil pemain saat di pit lane) =====
 function aiInput(c, dt) {
   if (c.reactT > 0) { c.reactT -= dt; return { gas: 0, brake: 0, steer: 0 }; }
-  const prof = getProfile(c.grip), v = c.v;
+  const v = c.v, rel = relMeters(c);
+  const prof = getProfile(c.gripEff);
   const pace = c.finished ? 0.62 : c.skill * c.paceNoise;
   let tv = prof[(c.idx + Math.ceil((8 + v * 0.12) / SPACING)) % N] * pace;
 
-  // Kesalahan acak (melebar dan kehilangan waktu)
-  if (c.errorT > 0) c.errorT -= dt;
-  else if (!c.finished && v > 35 && Math.random() < dt * 0.0025 * (1 + (1 - c.skill) * 30)) { c.errorT = 1.6; c.errSide = Math.random() < 0.5 ? -1 : 1; }
-
-  // Jalur dan menyalip
-  let desired = c.baseOff;
-  const ah = c.rank > 0 ? order[c.rank - 1] : null;
-  if (ah && !c.finished && !ah.finished) {
-    const gapM = (ah.prog - c.prog) * SPACING;
-    if (gapM < 26 && Math.abs(ah.lat - c.lat) < 3.4) {
-      desired = clamp(ah.lat + (ah.lat >= 0 ? -1 : 1) * 3.8, -(HW - 2.2), HW - 2.2);
-      if (gapM < 8) tv = Math.min(tv, ah.v + 0.5);
+  if (c.pit !== 'none') {
+    if (rel < LIMIT_START) tv = Math.min(tv, Math.sqrt(PIT_LIMIT * PIT_LIMIT + 2 * 22 * (LIMIT_START - rel)));
+    else if (rel < LIMIT_END) tv = Math.min(tv, PIT_LIMIT);
+    if (c.pit === 'in') { const dist = c.boxM - rel; if (dist < 90) tv = Math.min(tv, Math.sqrt(2 * 8 * Math.max(dist, 0))); }
+    if (c.pit === 'stop') tv = 0;
+    c.offCur = pitLat(rel, c);
+  } else {
+    // Kesalahan acak (melebar dan kehilangan waktu)
+    if (c.errorT > 0) c.errorT -= dt;
+    else if (!c.finished && v > 35 && Math.random() < dt * 0.0025 * (1 + (1 - c.skill) * 30)) { c.errorT = 1.6; c.errSide = Math.random() < 0.5 ? -1 : 1; }
+    // Jalur dan menyalip
+    let desired = c.baseOff;
+    const ah = c.rank > 0 ? order[c.rank - 1] : null;
+    if (ah && !c.finished && !ah.finished) {
+      const gapM = (ah.prog - c.prog) * SPACING;
+      if (gapM < 26 && Math.abs(ah.lat - c.lat) < 3.4) {
+        desired = clamp(ah.lat + (ah.lat >= 0 ? -1 : 1) * 3.8, -(HW - 2.2), HW - 2.2);
+        if (gapM < 8) tv = Math.min(tv, ah.v + 0.5);
+      }
     }
+    if (c.errorT > 0) { desired = c.errSide * (HW + 1.5); tv *= 0.78; }
+    if (c.finished) desired = 0;
+    c.offCur += clamp(desired - c.offCur, -3 * dt, 3 * dt);
   }
-  if (c.errorT > 0) { desired = c.errSide * (HW + 1.5); tv *= 0.78; }
-  if (c.finished) desired = 0;
-  c.offCur += clamp(desired - c.offCur, -3 * dt, 3 * dt);
 
   const li = (c.idx + Math.round((9 + 0.5 * v) / SPACING)) % N;
   const tx = pts[li].x + nrm[li].x * c.offCur, tz = pts[li].z + nrm[li].z * c.offCur;
@@ -511,6 +658,7 @@ window.addEventListener('keydown', e => { if (keyMap[e.key]) { input[keyMap[e.ke
 window.addEventListener('keyup', e => { if (keyMap[e.key]) input[keyMap[e.key]] = false; });
 document.addEventListener('touchmove', e => e.preventDefault(), { passive: false });
 document.addEventListener('gesturestart', e => e.preventDefault());
+const playerInput = () => ({ gas: input.gas ? 1 : 0, brake: input.brake ? 1 : 0, steer: (input.right ? 1 : 0) - (input.left ? 1 : 0) });
 
 // ===== State game =====
 let state = 'menu';   // menu | lights | race | finishing | results
@@ -533,18 +681,19 @@ const hexStr = n => '#' + n.toString(16).padStart(6, '0');
 
 // ===== Fisika (dipakai pemain dan bot) =====
 function stepRacer(c, dt, inp) {
+  const md = MODES[c.mode];
   c.thr += (inp.gas - c.thr) * Math.min(1, dt * 7);
   c.brk += (inp.brake - c.brk) * Math.min(1, dt * 9);
   c.steer += (inp.steer - c.steer) * Math.min(1, dt * (inp.steer === 0 ? 9 : 6));
-  c.off = c.dist > HW + 1.6;
+  c.off = c.pit !== 'none' ? false : c.dist > HW + 1.6;
   let v = c.v;
-  const accel = c.thr * ACC * c.power * Math.max(0, 1 - v / VMAX);
+  const accel = c.thr * ACC * c.power * md.pow * (1 - 0.06 * c.fuel) * (c.fuel <= 0 ? 0.25 : 1) * Math.max(0, 1 - v / (VMAX * md.vmax));
   const roll = 0.55 + 0.0003 * v * v;
-  const brake = v > 0.2 ? c.brk * BRK : 0;
+  const brake = v > 0.2 ? c.brk * BRK * (0.6 + 0.4 * c.tyreF) : 0;
   v += (accel - roll - brake) * dt;
   if (c.off) v -= (6 + 0.25 * v) * dt;
   v = Math.max(0, v);
-  const grip = (26 + 0.0045 * v * v) * c.grip * (c.off ? 0.55 : 1);
+  const grip = (26 + 0.0045 * v * v) * c.gripEff * (c.off ? 0.55 : 1);
   let yaw = c.steer * MAXYAW * sfun(v);
   const latAcc = Math.abs(v * yaw);
   if (latAcc > grip) {
@@ -556,6 +705,12 @@ function stepRacer(c, dt, inp) {
   c.x += Math.sin(c.h) * v * dt;
   c.z += Math.cos(c.h) * v * dt;
   c.spin += v / 0.48 * dt;
+
+  // Keausan ban dan konsumsi bahan bakar
+  const ds = v * dt;
+  const load = 1 + 1.6 * Math.min(1, latAcc / Math.max(grip, 1)) + 0.9 * c.brk + (latAcc > grip ? 1.5 : 0) + (c.off ? 1 : 0);
+  c.life = Math.max(0, c.life - COMP[c.tyre].wear * (ds / LAP_LEN) * load);
+  c.fuel = Math.max(0, c.fuel - FUEL_PER_M * ds * (0.4 + 0.6 * c.thr) * md.fuel);
 
   // Hitung lap
   const target = (c.lapsDone + 1) * N;
@@ -606,7 +761,10 @@ function stepAll(dt) {
   for (const c of racers) updateTrackPos(c);
   rankCars();
   for (const c of racers) {
-    const inp = c.ai ? aiInput(c, dt) : { gas: input.gas ? 1 : 0, brake: input.brake ? 1 : 0, steer: (input.right ? 1 : 0) - (input.left ? 1 : 0) };
+    updateEff(c);
+    botStrategy(c);
+    updatePit(c, dt);
+    const inp = (c.ai || c.pit !== 'none') ? aiInput(c, dt) : playerInput();
     stepRacer(c, dt, inp);
   }
   collide(dt);
@@ -625,7 +783,7 @@ function showResults() {
   let html = '<div class="rbox"><div class="rtitle">HASIL BALAP</div><div class="rsub">' + (player.finished ? 'Kamu finish P' + player.finPos + ' dari ' + racers.length : 'Kamu tidak finish') + '</div>';
   order.forEach((c, i) => {
     const t = !c.finished ? 'DNF' : (c === leader ? fmt(c.finT) : '+' + (c.finT - leader.finT).toFixed(3));
-    html += '<div class="rrow' + (c.isPlayer ? ' me' : '') + '"><span class="rp">' + (i + 1) + '</span><i style="background:' + hexStr(c.color) + '"></i><span class="rn">' + c.name + '<small>' + c.team + '</small></span><span class="rt">' + t + '</span></div>';
+    html += '<div class="rrow' + (c.isPlayer ? ' me' : '') + '"><span class="rp">' + (i + 1) + '</span><i style="background:' + hexStr(c.color) + '"></i><span class="rn">' + c.name + '<small>' + c.team + ' · ' + c.stops + ' pit</small></span><span class="rt">' + t + '</span></div>';
   });
   html += '<button id="btnAgain">BALAP LAGI</button></div>';
   $('results').innerHTML = html;
@@ -645,6 +803,23 @@ function startLights() {
   $('lights').style.display = 'flex';
   setLamps(0);
 }
+
+// ===== Tombol ban, mesin, pit =====
+function pickTyre(k) {
+  if (state === 'menu' || state === 'lights') { player.tyre = k; player.life = 1; updateEff(player); }
+  else player.nextTyre = k;
+}
+document.querySelectorAll('.tb').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); pickTyre(b.dataset.t); }));
+$('btnEng').addEventListener('pointerdown', e => {
+  e.preventDefault();
+  player.mode = player.mode === 'N' ? 'P' : (player.mode === 'P' ? 'S' : 'N');
+});
+$('btnPit').addEventListener('pointerdown', e => {
+  e.preventDefault();
+  if (state !== 'race' || player.pit !== 'none' || player.finished) return;
+  if (!player.pitWant && player.lapsDone >= TOTAL_LAPS - 1) { showMsg('TERLALU LAMBAT', 'lap', 1200); return; }
+  player.pitWant = !player.pitWant;
+});
 
 // ===== HUD per frame =====
 const mini = $('mini'), mctx = mini.getContext('2d'), MS = 220, PAD = 18;
@@ -670,6 +845,7 @@ function updateBoard() {
   boardEl.innerHTML = order.map((c, i) =>
     '<div class="brow' + (c.isPlayer ? ' me' : '') + '"><span class="bp">' + (i + 1) + '</span><i style="background:' + hexStr(c.color) + '"></i><span>' + c.code + '</span></div>').join('');
 }
+const tBar = $('tBar'), fBar = $('fBar'), tCirc = $('tCirc');
 function updateHud(dt) {
   const kmh = player.v * 3.6;
   $('spd').textContent = Math.round(kmh);
@@ -685,6 +861,31 @@ function updateHud(dt) {
   const ga = ahead && !ahead.finished ? ((ahead.prog - player.prog) * SPACING / Math.max(player.v, 20)).toFixed(1) + 's' : '—';
   const gb = behind && !player.finished ? ((player.prog - behind.prog) * SPACING / Math.max(behind.v, 20)).toFixed(1) + 's' : '—';
   $('gaps').innerHTML = '▲ ' + ga + '&nbsp;&nbsp;▼ ' + gb;
+
+  // Ban dan bahan bakar
+  tCirc.textContent = player.tyre; tCirc.style.background = COMP[player.tyre].color;
+  tBar.style.width = (player.life * 100).toFixed(0) + '%';
+  tBar.style.background = player.life > 0.5 ? '#5dff8f' : (player.life > 0.25 ? '#ffd23f' : '#ff5a5a');
+  fBar.style.width = (player.fuel * 100).toFixed(0) + '%';
+  fBar.style.background = player.fuel > 0.15 ? '#6ec6ff' : '#ff5a5a';
+  const preRace = state === 'menu' || state === 'lights';
+  $('tselLbl').textContent = preRace ? 'START' : 'NEXT';
+  document.querySelectorAll('.tb').forEach(b => b.classList.toggle('sel', b.dataset.t === (preRace ? player.tyre : player.nextTyre)));
+  $('btnEng').innerHTML = 'ENG<br>' + MODES[player.mode].name;
+  $('btnEng').classList.toggle('act', player.mode !== 'N');
+  $('btnPit').textContent = player.pitWant ? 'BOX ✓' : 'PIT';
+  $('btnPit').classList.toggle('act', player.pitWant);
+
+  let ps = '';
+  if (state === 'race' || state === 'finishing') {
+    if (player.fuel <= 0) ps = 'BAHAN BAKAR HABIS!';
+    else if (player.pit === 'in') ps = 'PIT LANE · LIMITER ' + Math.round(PIT_LIMIT * 3.6) + ' km/h';
+    else if (player.pit === 'stop') ps = 'PIT STOP ' + Math.max(0, player.stopLeft).toFixed(1) + 's';
+    else if (player.pit === 'out') ps = 'GO GO GO!';
+    else if (player.pitWant) ps = 'BOX BOX · masuk pit di lap ini';
+    else if (player.life < 0.2) ps = 'BAN HABIS!';
+  }
+  $('pitStat').textContent = ps;
 
   contactT = Math.max(0, contactT - dt);
   if (state === 'race' && contactT > 0) { warnEl.textContent = 'CONTACT'; warnEl.style.color = '#ffb347'; warnEl.style.display = 'block'; }
