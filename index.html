@@ -67,8 +67,10 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavi
 #startScreen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2vmin;background:linear-gradient(160deg,#ffb3c7 0%,#a8dcff 100%);color:#fff;text-align:center;z-index:10}
 #startScreen h1{margin:0;font-size:14vmin;font-style:italic;font-weight:900;letter-spacing:.5vmin;text-shadow:0 1vmin 0 #e8344e,0 1.6vmin 0 rgba(0,0,0,.25)}
 #startScreen p{margin:0;font-size:3vmin;color:#2b2d42;font-weight:700}
-#btnStart,#btnAgain{margin-top:2vmin;padding:2.6vmin 9vmin;font-size:6vmin;font-weight:900;font-style:italic;color:#fff;background:#e8344e;border:.8vmin solid #fff;border-radius:4vmin;box-shadow:0 1.2vmin 0 #a31d33}
-#btnAgain{font-size:4.4vmin;padding:1.8vmin 7vmin;margin-top:1.6vmin}
+#btnStart,#btnAgain,#btnGarage{margin-top:2vmin;padding:2.6vmin 9vmin;font-size:6vmin;font-weight:900;font-style:italic;color:#fff;background:#e8344e;border:.8vmin solid #fff;border-radius:4vmin;box-shadow:0 1.2vmin 0 #a31d33}
+#btnAgain,#btnGarage{font-size:4.2vmin;padding:1.6vmin 6vmin;margin-top:1.6vmin}
+#btnGarage{background:#3a3f6b;box-shadow:0 1.2vmin 0 #23264a}
+.rbtns{display:flex;justify-content:center;gap:3vmin}
 #results{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(24,18,36,.78);z-index:9}
 .rbox{width:88vmin;max-width:94%;color:#fff;text-align:center;font-weight:900;font-style:italic}
 .rtitle{font-size:6vmin}
@@ -80,6 +82,43 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavi
 .rrow .rn{flex:1}
 .rrow .rn small{font-size:2.2vmin;color:#ffd1dc;margin-left:1.2vmin}
 .rrow .rt{min-width:18vmin;text-align:right}
+
+/* ===== Garasi: pilih role, mobil, warna ===== */
+#garage{position:absolute;inset:0;display:none;flex-direction:column;padding:2.4vmin 3vmin;background:linear-gradient(160deg,#2b1f4a 0%,#14213d 100%);color:#fff;z-index:8;font-weight:900;font-style:italic}
+.gtitle{font-size:5vmin;line-height:6vmin;text-shadow:0 .6vmin 0 #e8344e}
+.gmain{flex:1;display:flex;gap:2vmin;min-height:0;margin-top:1vmin}
+.gcol{display:flex;flex-direction:column;gap:1vmin;min-width:0}
+#roleList{width:34vmin}
+.gmid{flex:1.2;background:rgba(255,255,255,.08);border-radius:2.4vmin;padding:1.6vmin 2vmin}
+.gright{flex:1}
+.rbtn{padding:0 2vmin;height:8.6vmin;display:flex;align-items:center;border-radius:2vmin;font-size:3vmin;background:rgba(255,255,255,.12);border:.4vmin solid transparent}
+.rbtn.sel{background:#e8344e;border-color:#fff}
+#roleName{font-size:4.2vmin;line-height:5vmin}
+#roleDesc{font-size:2.5vmin;font-weight:700;font-style:normal;color:#ffd1dc;min-height:8vmin;line-height:3.2vmin}
+.arow{display:flex;align-items:center;gap:1.2vmin;height:7vmin;font-size:2.6vmin}
+.alab{width:24vmin;line-height:2.8vmin}
+.alab small{display:block;font-size:1.7vmin;font-weight:700;font-style:normal;color:#ffd1dc;line-height:2vmin}
+.pips{display:flex;gap:.8vmin;flex:1}
+.pip{flex:1;height:2.6vmin;border-radius:.8vmin;background:rgba(255,255,255,.2)}
+.pip.on{background:#5dff8f}
+.abtn{width:6vmin;height:6vmin;border-radius:50%;background:rgba(255,255,255,.2);font-size:4vmin;display:flex;align-items:center;justify-content:center;border:.4vmin solid #fff;font-style:normal}
+.abtn.dis{opacity:.3}
+#ptsLeft{font-size:2.6vmin;color:#ffd23f;margin-top:.6vmin}
+#carList{display:grid;grid-template-columns:1fr 1fr;gap:1vmin}
+.cbtn{height:16vmin;border-radius:2vmin;padding:1.2vmin 1.8vmin;background:rgba(255,255,255,.12);border:.4vmin solid transparent;display:flex;flex-direction:column;justify-content:space-between}
+.cbtn.sel{background:rgba(232,52,78,.55);border-color:#fff}
+.cn{font-size:3.2vmin;line-height:3.6vmin}
+.cd{font-size:2vmin;font-weight:700;font-style:normal;color:#ffd1dc}
+.cbars{display:flex;gap:1vmin}
+.cb{flex:1}
+.cb span{font-size:1.6vmin;display:block;line-height:1.9vmin}
+.cb div{height:1.2vmin;background:rgba(255,255,255,.2);border-radius:1vmin;overflow:hidden}
+.cb i{display:block;height:100%;background:#6ec6ff}
+.gsub{font-size:2.4vmin;margin-top:1vmin}
+#colorList{display:flex;gap:1.6vmin;flex-wrap:wrap}
+.sw{width:7vmin;height:7vmin;border-radius:50%;border:.5vmin solid #fff}
+.sw.sel{outline:.7vmin solid #5dff8f}
+#btnGo{margin-top:auto;height:12vmin;font-size:5vmin;font-weight:900;font-style:italic;color:#fff;background:#e8344e;border:.8vmin solid #fff;border-radius:3vmin;box-shadow:0 1vmin 0 #a31d33;width:100%}
 </style>
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
@@ -124,9 +163,26 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavi
   <div id="btnEng" class="btn">ENG<br>NORMAL</div>
   <div id="btnPit" class="btn">PIT</div>
   <div id="results"></div>
+  <div id="garage">
+    <div class="gtitle">PILIH ROLE &amp; MOBIL</div>
+    <div class="gmain">
+      <div class="gcol" id="roleList"></div>
+      <div class="gcol gmid">
+        <div id="roleName"></div>
+        <div id="roleDesc"></div>
+        <div id="attrList"></div>
+        <div id="ptsLeft"></div>
+      </div>
+      <div class="gcol gright">
+        <div id="carList"></div>
+        <div class="gsub">WARNA</div>
+        <div id="colorList"></div>
+        <button id="btnGo" data-act="go">MULAI BALAP</button>
+      </div>
+    </div>
+  </div>
   <div id="startScreen">
     <h1>APEX/RACING</h1>
-    <p>Tahap 3 · Ban, Bahan Bakar &amp; Pit Stop</p>
     <button id="btnStart">TAP TO START</button>
     <p>Layar otomatis fullscreen &amp; landscape</p>
   </div>
@@ -146,6 +202,8 @@ const TOTAL_LAPS = 5;    // jumlah lap balapan
 const BOT_MARGIN = 0.94; // seberapa dekat bot ke batas grip (makin kecil = bot makin pelan)
 const PLAYER_SLOT = 7;   // posisi start pemain (0 = pole, 7 = P8)
 const PIT_LIMIT = 28;    // batas kecepatan di pit lane (m/s, 28 = ±100 km/h)
+const ROLE_POINTS = 10;  // total poin role
+const ROLE_MAX = 4;      // maksimal poin per kemampuan
 
 // Ban: base = grip dasar, wear = keausan per lap (dikali beban belok/rem)
 const COMP = {
@@ -160,6 +218,42 @@ const MODES = {
   S: { name: 'SAVE',   pow: 0.94, vmax: 0.96, fuel: 0.80 }
 };
 const STOP_TIME = { top: 2.3, high: 2.5, mid: 2.7, low: 3.0 };
+
+// ===== Role, mobil, warna (pilihan di garasi) =====
+const ATTRS = [
+  { k: 'tyre',   label: 'TYRE CARE',  hint: 'Ban lebih awet' },
+  { k: 'fuel',   label: 'FUEL SAVER', hint: 'Bahan bakar lebih irit' },
+  { k: 'slip',   label: 'OVERTAKE',   hint: 'Slipstream lebih kuat' },
+  { k: 'corner', label: 'CORNERING',  hint: 'Grip di tikungan' },
+  { k: 'brake',  label: 'BRAKING',    hint: 'Rem lebih kuat' },
+  { k: 'launch', label: 'LAUNCH',     hint: 'Start lebih kencang' }
+];
+const ROLES = [
+  { id: 'all',  name: 'ALL-ROUNDER',    desc: 'Seimbang di semua hal. Aman buat pemula.',                          a: { tyre: 2, fuel: 2, slip: 2, corner: 2, brake: 1, launch: 1 } },
+  { id: 'tyre', name: 'TYRE WHISPERER', desc: 'Ban awet, bisa pit lebih sedikit. Kurang jago menyalip.',            a: { tyre: 4, fuel: 1, slip: 0, corner: 2, brake: 1, launch: 2 } },
+  { id: 'over', name: 'OVERTAKER',      desc: 'Jago menempel dan menyalip lewat slipstream dan rem telat.',         a: { tyre: 0, fuel: 1, slip: 4, corner: 1, brake: 3, launch: 1 } },
+  { id: 'fuel', name: 'STRATEGIST',     desc: 'Irit bahan bakar dan ban. Cocok untuk strategi sedikit pit.',        a: { tyre: 3, fuel: 4, slip: 1, corner: 1, brake: 1, launch: 0 } },
+  { id: 'spr',  name: 'SPRINTER',       desc: 'Start dan tikungan kencang, tapi boros ban.',                         a: { tyre: 0, fuel: 1, slip: 1, corner: 3, brake: 2, launch: 3 } }
+];
+const CARS = [
+  { id: 'bal', name: 'APEX R1', desc: 'Seimbang',              power: 0.97, grip: 0.97, fuel: 1.00, wear: 1.00 },
+  { id: 'spd', name: 'APEX S1', desc: 'Kencang di lurusan',    power: 1.00, grip: 0.95, fuel: 1.05, wear: 1.08 },
+  { id: 'grp', name: 'APEX G1', desc: 'Lengket di tikungan',   power: 0.95, grip: 1.00, fuel: 1.00, wear: 1.05 },
+  { id: 'eco', name: 'APEX E1', desc: 'Irit dan awet',         power: 0.96, grip: 0.96, fuel: 0.88, wear: 0.88 }
+];
+const COLORS = [0xe8344e, 0x9ef01a, 0x00d1ff, 0xffd23f, 0x3d3d4e, 0xfafafa];
+const sumVals = o => Object.values(o).reduce((s, x) => s + x, 0);
+function computeMods(a, car) {
+  return {
+    wear: (1 - 0.07 * a.tyre) * car.wear,
+    fuel: (1 - 0.045 * a.fuel) * car.fuel,
+    slip: 0.10 + 0.04 * a.slip,
+    grip: 1 + 0.008 * a.corner,
+    brake: 1 + 0.03 * a.brake,
+    launch: 1 + 0.03 * a.launch
+  };
+}
+const DEFAULT_MODS = { wear: 1, fuel: 1, slip: 0.10, grip: 1, brake: 1, launch: 1 };
 
 const $ = id => document.getElementById(id);
 const stage = $('stage');
@@ -439,7 +533,7 @@ const ROSTER = [
 function makeRacer(o, isPlayer) {
   const model = buildCar(o.color, o.helmet);
   return Object.assign({}, o, {
-    isPlayer, model, power: TIERS[o.tier], grip: TIERS[o.tier],
+    isPlayer, model, power: TIERS[o.tier], grip: TIERS[o.tier], mods: Object.assign({}, DEFAULT_MODS), slipF: 1, role: '',
     x: 0, z: 0, h: 0, v: 0, steer: 0, thr: 0, brk: 0, spin: 0,
     idx: 0, total: 0, prevTotal: 0, prog: 0, dist: 0, lat: 0, off: false, rank: 0,
     lapsDone: 0, lapStartT: 0, lastLap: null, bestLap: null,
@@ -450,7 +544,7 @@ function makeRacer(o, isPlayer) {
     pit: 'none', pitWant: false, stops: 0, boxM: 0, stopLeft: 0, pitThr: 0.3
   });
 }
-const player = makeRacer({ code: 'YOU', name: 'Kamu', team: 'Apex Racing', color: 0xe8344e, helmet: 0xffd23f, tier: 'mid', skill: 1 }, true);
+const player = makeRacer({ code: 'YOU', name: 'Kamu', team: 'APEX R1', color: 0xe8344e, helmet: 0xffd23f, tier: 'mid', skill: 1 }, true);
 const bots = ROSTER.map(r => makeRacer(r, false));
 const racers = [player, ...bots];
 const order = racers.slice();
@@ -466,6 +560,7 @@ gridOrder.forEach((c, k) => {
   b.position.set(p.x - n.x * 28.5, 2.5, p.z - n.z * 28.5); b.rotation.y = ry; scene.add(b);
   const s = new THREE.Mesh(new THREE.BoxGeometry(0.4, 3.2, 8), mat(c.color));
   s.position.set(p.x - n.x * 25.3, 1.8, p.z - n.z * 25.3); s.rotation.y = ry; scene.add(s);
+  c.slab = s;
 });
 
 // ===== Posisi di trek =====
@@ -502,7 +597,7 @@ const relMeters = c => relMetersIdx(c.idx);
 const tyreCurve = L => (L > 0.35 ? 1 - 0.06 * (1 - L) / 0.65 : 0.94 - 0.24 * (0.35 - L) / 0.35);
 function updateEff(c) {
   c.tyreF = COMP[c.tyre].base * tyreCurve(c.life);
-  c.gripEff = c.grip * c.tyreF * (1 - 0.025 * c.fuel);
+  c.gripEff = c.grip * c.mods.grip * c.tyreF * (1 - 0.025 * c.fuel);
 }
 
 // ===== Grid start =====
@@ -522,7 +617,7 @@ function placeGrid() {
     c.finished = false; c.finPos = 0; c.finT = 0; c.ai = !c.isPlayer;
     c.errorT = 0; c.paceNoise = 1; c.offCur = lat; c.baseOff = (Math.random() - 0.5) * 3;
     c.reactT = c.isPlayer ? 0 : 0.12 + Math.random() * 0.35;
-    c.life = 1; c.fuel = 1; c.mode = 'N'; c.pit = 'none'; c.pitWant = false; c.stops = 0;
+    c.life = 1; c.fuel = 1; c.mode = 'N'; c.pit = 'none'; c.pitWant = false; c.stops = 0; c.slipF = 1;
     c.boxM = -90 + s * 14; c.pitThr = 0.26 + Math.random() * 0.12;
     if (!c.isPlayer) {
       const r = Math.random();
@@ -661,7 +756,7 @@ document.addEventListener('gesturestart', e => e.preventDefault());
 const playerInput = () => ({ gas: input.gas ? 1 : 0, brake: input.brake ? 1 : 0, steer: (input.right ? 1 : 0) - (input.left ? 1 : 0) });
 
 // ===== State game =====
-let state = 'menu';   // menu | lights | race | finishing | results
+let state = 'menu';   // menu | garage | lights | race | finishing | results
 let raceTime = 0, lightsT = 0, lightsHold = 1, finTimer = 0, contactT = 0, camH = 0;
 
 // ===== HUD helper =====
@@ -687,9 +782,11 @@ function stepRacer(c, dt, inp) {
   c.steer += (inp.steer - c.steer) * Math.min(1, dt * (inp.steer === 0 ? 9 : 6));
   c.off = c.pit !== 'none' ? false : c.dist > HW + 1.6;
   let v = c.v;
-  const accel = c.thr * ACC * c.power * md.pow * (1 - 0.06 * c.fuel) * (c.fuel <= 0 ? 0.25 : 1) * Math.max(0, 1 - v / (VMAX * md.vmax));
+  const launchF = 1 + (c.mods.launch - 1) * clamp(1 - raceTime / 6, 0, 1);
+  const vTop = VMAX * md.vmax * (1 + 0.6 * (c.slipF - 1));
+  const accel = c.thr * ACC * c.power * md.pow * launchF * c.slipF * (1 - 0.06 * c.fuel) * (c.fuel <= 0 ? 0.25 : 1) * Math.max(0, 1 - v / vTop);
   const roll = 0.55 + 0.0003 * v * v;
-  const brake = v > 0.2 ? c.brk * BRK * (0.6 + 0.4 * c.tyreF) : 0;
+  const brake = v > 0.2 ? c.brk * BRK * c.mods.brake * (0.6 + 0.4 * c.tyreF) : 0;
   v += (accel - roll - brake) * dt;
   if (c.off) v -= (6 + 0.25 * v) * dt;
   v = Math.max(0, v);
@@ -709,8 +806,8 @@ function stepRacer(c, dt, inp) {
   // Keausan ban dan konsumsi bahan bakar
   const ds = v * dt;
   const load = 1 + 1.6 * Math.min(1, latAcc / Math.max(grip, 1)) + 0.9 * c.brk + (latAcc > grip ? 1.5 : 0) + (c.off ? 1 : 0);
-  c.life = Math.max(0, c.life - COMP[c.tyre].wear * (ds / LAP_LEN) * load);
-  c.fuel = Math.max(0, c.fuel - FUEL_PER_M * ds * (0.4 + 0.6 * c.thr) * md.fuel);
+  c.life = Math.max(0, c.life - COMP[c.tyre].wear * (ds / LAP_LEN) * load * c.mods.wear);
+  c.fuel = Math.max(0, c.fuel - FUEL_PER_M * ds * (0.4 + 0.6 * c.thr) * md.fuel * c.mods.fuel);
 
   // Hitung lap
   const target = (c.lapsDone + 1) * N;
@@ -760,6 +857,15 @@ function stepAll(dt) {
   raceTime += dt;
   for (const c of racers) updateTrackPos(c);
   rankCars();
+  // Slipstream: menempel di belakang mobil lain = lebih cepat
+  for (const c of racers) {
+    c.slipF = 1;
+    const ah = c.rank > 0 ? order[c.rank - 1] : null;
+    if (ah && !ah.finished && !c.finished && c.pit === 'none' && ah.pit === 'none') {
+      const gap = (ah.prog - c.prog) * SPACING;
+      if (gap > 3 && gap < 22 && Math.abs(ah.lat - c.lat) < 2.8 && ah.v > 20) c.slipF = 1 + c.mods.slip * (1 - gap / 22);
+    }
+  }
   for (const c of racers) {
     updateEff(c);
     botStrategy(c);
@@ -780,15 +886,16 @@ function showResults() {
   state = 'results';
   msgEl.style.display = 'none';
   const leader = order.find(c => c.finished);
-  let html = '<div class="rbox"><div class="rtitle">HASIL BALAP</div><div class="rsub">' + (player.finished ? 'Kamu finish P' + player.finPos + ' dari ' + racers.length : 'Kamu tidak finish') + '</div>';
+  let html = '<div class="rbox"><div class="rtitle">HASIL BALAP</div><div class="rsub">' + (player.finished ? 'Kamu finish P' + player.finPos + ' dari ' + racers.length : 'Kamu tidak finish') + ' · ' + player.role + '</div>';
   order.forEach((c, i) => {
     const t = !c.finished ? 'DNF' : (c === leader ? fmt(c.finT) : '+' + (c.finT - leader.finT).toFixed(3));
     html += '<div class="rrow' + (c.isPlayer ? ' me' : '') + '"><span class="rp">' + (i + 1) + '</span><i style="background:' + hexStr(c.color) + '"></i><span class="rn">' + c.name + '<small>' + c.team + ' · ' + c.stops + ' pit</small></span><span class="rt">' + t + '</span></div>';
   });
-  html += '<button id="btnAgain">BALAP LAGI</button></div>';
+  html += '<div class="rbtns"><button id="btnAgain">BALAP LAGI</button><button id="btnGarage">GARASI</button></div></div>';
   $('results').innerHTML = html;
   $('results').style.display = 'flex';
   $('btnAgain').addEventListener('click', startLights);
+  $('btnGarage').addEventListener('click', openGarage);
 }
 
 // ===== Lampu start =====
@@ -796,6 +903,7 @@ const lamps = [...document.querySelectorAll('.lamp')];
 function setLamps(n) { lamps.forEach((l, i) => l.classList.toggle('on', i < n)); }
 function startLights() {
   $('results').style.display = 'none';
+  $('garage').style.display = 'none';
   msgEl.style.display = 'none';
   placeGrid();
   raceTime = 0; lightsT = 0; lightsHold = 0.7 + Math.random() * 1.1;
@@ -804,9 +912,95 @@ function startLights() {
   setLamps(0);
 }
 
+// ===== Garasi: pilih role, mobil, warna =====
+let sel = { role: 'all', car: 'bal', color: 0xe8344e, custom: { tyre: 0, fuel: 0, slip: 0, corner: 0, brake: 0, launch: 0 } };
+try {
+  const s = JSON.parse(localStorage.getItem('apexRacingSel') || 'null');
+  if (s) {
+    if (s.role === 'custom' || ROLES.some(r => r.id === s.role)) sel.role = s.role;
+    if (CARS.some(c => c.id === s.car)) sel.car = s.car;
+    if (COLORS.includes(s.color)) sel.color = s.color;
+    if (s.custom && ATTRS.every(t => Number.isInteger(s.custom[t.k]) && s.custom[t.k] >= 0 && s.custom[t.k] <= ROLE_MAX) && sumVals(s.custom) <= ROLE_POINTS) sel.custom = s.custom;
+  }
+} catch (e) {}
+
+function curAlloc() { return sel.role === 'custom' ? sel.custom : ROLES.find(r => r.id === sel.role).a; }
+
+function renderGarage() {
+  const a = curAlloc(), used = sumVals(a);
+  const role = sel.role === 'custom' ? { name: 'CUSTOM', desc: 'Bagi ' + ROLE_POINTS + ' poin sesuka kamu. Maksimal ' + ROLE_MAX + ' poin per kemampuan.' } : ROLES.find(r => r.id === sel.role);
+  $('roleList').innerHTML = ROLES.map(r => '<div class="rbtn' + (sel.role === r.id ? ' sel' : '') + '" data-act="role" data-v="' + r.id + '">' + r.name + '</div>').join('') +
+    '<div class="rbtn' + (sel.role === 'custom' ? ' sel' : '') + '" data-act="role" data-v="custom">CUSTOM</div>';
+  $('roleName').textContent = role.name;
+  $('roleDesc').textContent = role.desc;
+  $('attrList').innerHTML = ATTRS.map(t => {
+    let pips = '';
+    for (let i = 0; i < ROLE_MAX; i++) pips += '<div class="pip' + (i < a[t.k] ? ' on' : '') + '"></div>';
+    return '<div class="arow"><div class="alab">' + t.label + '<small>' + t.hint + '</small></div><div class="pips">' + pips + '</div>' +
+      '<div class="abtn' + (a[t.k] <= 0 ? ' dis' : '') + '" data-act="dec" data-v="' + t.k + '">−</div>' +
+      '<div class="abtn' + ((used >= ROLE_POINTS || a[t.k] >= ROLE_MAX) ? ' dis' : '') + '" data-act="inc" data-v="' + t.k + '">+</div></div>';
+  }).join('');
+  $('ptsLeft').textContent = sel.role === 'custom' ? 'Sisa poin: ' + (ROLE_POINTS - used) : 'Tekan − untuk mengubah jadi CUSTOM';
+  $('carList').innerHTML = CARS.map(c => {
+    const bars = [['PWR', (c.power - 0.9) / 0.12], ['GRP', (c.grip - 0.9) / 0.12], ['ECO', (1.2 - c.fuel) / 0.4], ['TYR', (1.2 - c.wear) / 0.4]]
+      .map(b => '<div class="cb"><span>' + b[0] + '</span><div><i style="width:' + Math.round(clamp(b[1], 0.05, 1) * 100) + '%"></i></div></div>').join('');
+    return '<div class="cbtn' + (sel.car === c.id ? ' sel' : '') + '" data-act="car" data-v="' + c.id + '"><div><div class="cn">' + c.name + '</div><div class="cd">' + c.desc + '</div></div><div class="cbars">' + bars + '</div></div>';
+  }).join('');
+  $('colorList').innerHTML = COLORS.map(c => '<div class="sw' + (sel.color === c ? ' sel' : '') + '" style="background:' + hexStr(c) + '" data-act="color" data-v="' + c + '"></div>').join('');
+}
+
+function applySelection() {
+  const car = CARS.find(c => c.id === sel.car), a = curAlloc();
+  player.power = car.power; player.grip = car.grip;
+  player.mods = computeMods(a, car);
+  player.team = car.name;
+  player.role = sel.role === 'custom' ? 'CUSTOM' : ROLES.find(r => r.id === sel.role).name;
+  if (player.color !== sel.color) {
+    const helmet = sel.color === 0xffd23f ? 0xffffff : 0xffd23f;
+    scene.remove(player.model.group);
+    player.model.group.children[0].geometry.dispose();
+    player.model = buildCar(sel.color, helmet);
+    player.color = sel.color; player.helmet = helmet;
+    player.slab.material.color.set(sel.color);
+  }
+  updateEff(player);
+}
+
+function openGarage() {
+  $('results').style.display = 'none';
+  $('lights').style.display = 'none';
+  msgEl.style.display = 'none';
+  state = 'garage';
+  placeGrid();
+  renderGarage();
+  $('garage').style.display = 'flex';
+}
+
+$('garage').addEventListener('click', e => {
+  const t = e.target.closest('[data-act]');
+  if (!t) return;
+  const act = t.dataset.act, v = t.dataset.v;
+  if (act === 'go') {
+    applySelection();
+    try { localStorage.setItem('apexRacingSel', JSON.stringify(sel)); } catch (_) {}
+    startLights();
+    return;
+  }
+  if (act === 'role') sel.role = v;
+  else if (act === 'car') sel.car = v;
+  else if (act === 'color') sel.color = parseInt(v, 10);
+  else if (act === 'inc' || act === 'dec') {
+    if (sel.role !== 'custom') { sel.custom = Object.assign({}, curAlloc()); sel.role = 'custom'; }
+    const used = sumVals(sel.custom);
+    if (act === 'inc' && used < ROLE_POINTS && sel.custom[v] < ROLE_MAX) sel.custom[v]++;
+    if (act === 'dec' && sel.custom[v] > 0) sel.custom[v]--;
+  }
+  renderGarage();
+});
+
 // ===== Tombol ban, mesin, pit =====
 function pickTyre(k) {
-  if (state === 'menu' || state === 'lights') { player.tyre = k; player.life = 1; updateEff(player); }
+  if (state === 'menu' || state === 'garage' || state === 'lights') { player.tyre = k; player.life = 1; updateEff(player); }
   else player.nextTyre = k;
 }
 document.querySelectorAll('.tb').forEach(b => b.addEventListener('pointerdown', e => { e.preventDefault(); pickTyre(b.dataset.t); }));
@@ -839,7 +1033,7 @@ const baseMap = document.createElement('canvas'); baseMap.width = baseMap.height
 const boardEl = $('board');
 let boardKey = '';
 function updateBoard() {
-  const key = order.map(c => c.code).join();
+  const key = order.map(c => c.code + c.color).join();
   if (key === boardKey) return;
   boardKey = key;
   boardEl.innerHTML = order.map((c, i) =>
@@ -868,7 +1062,7 @@ function updateHud(dt) {
   tBar.style.background = player.life > 0.5 ? '#5dff8f' : (player.life > 0.25 ? '#ffd23f' : '#ff5a5a');
   fBar.style.width = (player.fuel * 100).toFixed(0) + '%';
   fBar.style.background = player.fuel > 0.15 ? '#6ec6ff' : '#ff5a5a';
-  const preRace = state === 'menu' || state === 'lights';
+  const preRace = state === 'menu' || state === 'garage' || state === 'lights';
   $('tselLbl').textContent = preRace ? 'START' : 'NEXT';
   document.querySelectorAll('.tb').forEach(b => b.classList.toggle('sel', b.dataset.t === (preRace ? player.tyre : player.nextTyre)));
   $('btnEng').innerHTML = 'ENG<br>' + MODES[player.mode].name;
@@ -876,7 +1070,7 @@ function updateHud(dt) {
   $('btnPit').textContent = player.pitWant ? 'BOX ✓' : 'PIT';
   $('btnPit').classList.toggle('act', player.pitWant);
 
-  let ps = '';
+  let ps = '', pcol = '#ffd23f';
   if (state === 'race' || state === 'finishing') {
     if (player.fuel <= 0) ps = 'BAHAN BAKAR HABIS!';
     else if (player.pit === 'in') ps = 'PIT LANE · LIMITER ' + Math.round(PIT_LIMIT * 3.6) + ' km/h';
@@ -884,8 +1078,10 @@ function updateHud(dt) {
     else if (player.pit === 'out') ps = 'GO GO GO!';
     else if (player.pitWant) ps = 'BOX BOX · masuk pit di lap ini';
     else if (player.life < 0.2) ps = 'BAN HABIS!';
+    else if (player.slipF > 1.03) { ps = 'SLIPSTREAM'; pcol = '#6ec6ff'; }
   }
   $('pitStat').textContent = ps;
+  $('pitStat').style.color = pcol;
 
   contactT = Math.max(0, contactT - dt);
   if (state === 'race' && contactT > 0) { warnEl.textContent = 'CONTACT'; warnEl.style.color = '#ffb347'; warnEl.style.display = 'block'; }
@@ -901,7 +1097,7 @@ function updateHud(dt) {
     mctx.fillStyle = hexStr(c.color); mctx.fill();
   }
   mctx.beginPath(); mctx.arc(mx(player.x), my(player.z), 8, 0, Math.PI * 2);
-  mctx.fillStyle = '#e8344e'; mctx.fill(); mctx.lineWidth = 3; mctx.strokeStyle = '#fff'; mctx.stroke();
+  mctx.fillStyle = hexStr(player.color); mctx.fill(); mctx.lineWidth = 3; mctx.strokeStyle = '#fff'; mctx.stroke();
 }
 function updateMeshes() {
   for (const c of racers) {
@@ -935,9 +1131,9 @@ $('btnStart').addEventListener('click', async () => {
   } catch (e) {}
   $('startScreen').style.display = 'none';
   layout();
-  startLights();
+  openGarage();
 });
-$('btnRestart').addEventListener('click', () => { if (state !== 'menu') startLights(); });
+$('btnRestart').addEventListener('click', () => { if (state !== 'menu' && state !== 'garage') startLights(); });
 
 // ===== Loop =====
 let last = performance.now();
@@ -970,6 +1166,7 @@ function frame(t) {
 }
 
 layout();
+applySelection();
 placeGrid();
 requestAnimationFrame(frame);
 </script>
